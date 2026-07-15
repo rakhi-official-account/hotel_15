@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aura Haven Resort & Spa - Contact Us. Get in touch for booking reservations, locations, support, and frequently asked questions.">
+    <title>Contact Us | Aura Haven Resort & Spa</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER & NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-luxury fixed-top navbar-internal" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AURA<span>HAVEN</span></a>
+            <button class="navbar-toggler navbar-toggler-luxury" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon-custom"></span>
+                <span class="navbar-toggler-icon-custom"></span>
+                <span class="navbar-toggler-icon-custom"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rooms.html">Rooms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="facilities.html">Facilities</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-4">
+                    <button class="btn btn-luxury" data-bs-toggle="modal" data-bs-target="#bookingInquiryModal">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- INTERNAL PAGE HERO BANNER -->
+    <div class="internal-hero" style="background-image: url('assets/hero_exterior.png');">
+        <div class="internal-hero-overlay"></div>
+        <div class="internal-hero-content">
+            <h1 class="internal-hero-title">Contact Us</h1>
+            <ul class="breadcrumb-luxury">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Contact</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MAIN CONTACT FORM & INFO SECTION -->
+    <section class="section-padding bg-light-gray">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Reach Us</span>
+                <h2 class="section-title">Get In Touch</h2>
+                <p class="section-desc">Have questions about accommodations, restaurant tables, or private events? Fill out our form or contact us directly.</p>
+            </div>
+            
+            <div class="row g-4">
+                <!-- Info cards -->
+                <div class="col-lg-6">
+                    <div class="contact-info-card d-flex flex-column justify-content-between h-100">
+                        <div>
+                            <h4 class="font-serif mb-4 fs-4 text-primary">Office Details</h4>
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-location-dot"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>Resort Address</h5>
+                                    <p>128 Ocean Breeze Boulevard, Seaside Haven, SH 45910</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-phone"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>Reservations & Desk</h5>
+                                    <p>+1 (800) 459-AURA / +1 (555) 124-7890</p>
+                                </div>
+                            </div>
+                            
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-envelope"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>Email Contact</h5>
+                                    <p>reservations@aurahavenresort.com / info@aurahavenresort.com</p>
+                                </div>
+                            </div>
+
+                            <div class="contact-info-item">
+                                <div class="contact-info-icon"><i class="fa-solid fa-clock"></i></div>
+                                <div class="contact-info-text">
+                                    <h5>Working Hours</h5>
+                                    <p>Front Desk & Reservations: 24 Hours / 7 Days a week</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Inquiry Form -->
+                <div class="col-lg-6">
+                    <div class="bg-white p-5 rounded shadow-sm h-100">
+                        <h4 class="font-serif mb-4 fs-4 text-primary">Send Us A Message</h4>
+                        <form id="contactForm" class="form-luxury" data-form-type="Contact Inquiry">
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label for="contactName" class="form-label">Full Name *</label>
+                                    <input type="text" class="form-control" id="contactName" placeholder="Your name" required>
+                                </div>
+                                <div class="col-md-6">
+                                    <label for="contactEmail" class="form-label">Email Address *</label>
+                                    <input type="email" class="form-control" id="contactEmail" placeholder="your@email.com" required>
+                                </div>
+                                <div class="col-md-12">
+                                    <label for="contactPhone" class="form-label">Phone Number (Optional)</label>
+                                    <input type="tel" class="form-control" id="contactPhone" placeholder="+1 (555) 000-0000">
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactSubject" class="form-label">Subject *</label>
+                                    <input type="text" class="form-control" id="contactSubject" placeholder="What are you inquiring about?" required>
+                                </div>
+                                <div class="col-12">
+                                    <label for="contactMessage" class="form-label">Message *</label>
+                                    <textarea class="form-control" id="contactMessage" rows="5" placeholder="Write your message here..." required></textarea>
+                                </div>
+                                <div class="col-12 mt-4">
+                                    <button type="submit" class="btn btn-luxury w-100 py-3">Send Message</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FULL WIDTH GOOGLE MAP SECTION -->
+    <section class="p-0">
+        <div style="height: 450px; width: 100%;">
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d14878.683416208942!2d-80.12658145241725!3d25.790654030611855!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x88d9b4946358dbb3%3A0xe968eb1e27a6f23f!2sMiami%20Beach%2C%20FL!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+        </div>
+    </section>
+
+    <!-- FAQ ACCORDION SECTION -->
+    <section class="section-padding bg-white">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">Common Questions</span>
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-desc">Find answers to general questions about our resort stay policies, booking transfers, and amenities.</p>
+            </div>
+            
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="accordion accordion-luxury" id="generalFaq">
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingOne">
+                                <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                    Can the resort arrange airport transfers?
+                                </button>
+                            </h2>
+                            <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#generalFaq">
+                                <div class="accordion-body">
+                                    Yes, we provide luxury private transfers to and from the international airport. Please make this request in your booking inquiry or email us your flight details at least 24 hours prior to arrival.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingTwo">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                    Do you allow pets at the resort?
+                                </button>
+                            </h2>
+                            <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#generalFaq">
+                                <div class="accordion-body">
+                                    To maintain an allergy-free environment for all our guests, pets are generally not permitted inside the resort buildings, with the exception of certified guide/service dogs.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingThree">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                    Are high-speed internet connections free?
+                                </button>
+                            </h2>
+                            <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#generalFaq">
+                                <div class="accordion-body">
+                                    Yes, complimentary high-speed fiber-optic Wi-Fi is available in all rooms, corridors, dining rooms, pool areas, and conference spaces across the resort.
+                                </div>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <h2 class="accordion-header" id="headingFour">
+                                <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                    Can we rent the resort for private weddings or business summits?
+                                </button>
+                            </h2>
+                            <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#generalFaq">
+                                <div class="accordion-body">
+                                    Yes! We host private events, corporate board retreats, weddings, and conferences. Please fill out our contact inquiry form, and our events team will get in touch with catering menus and custom room block rates.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-luxury">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="footer-brand" href="index.html">AURA<span>HAVEN</span></a>
+                    <p class="mt-3 text-secondary pe-lg-4">A sanctuary of pure peace and quiet beauty, dedicated to delivering standard accommodations, luxury business events, and unforgettable resort stays.</p>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links text-secondary">
+                        <li class="mb-3"><i class="fa-solid fa-map-location-dot me-2 text-gold"></i> 128 Ocean Breeze Boulevard, Seaside Haven, SH 45910</li>
+                        <li class="mb-3"><i class="fa-solid fa-phone me-2 text-gold"></i> +1 (800) 459-AURA</li>
+                        <li class="mb-3"><i class="fa-solid fa-envelope me-2 text-gold"></i> reservations@aurahavenresort.com</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4>Newsletter</h4>
+                    <p class="text-secondary mb-3">Subscribe to receive details on luxury packages, updates, and seasonal resort rates.</p>
+                    <form class="form-luxury" data-form-type="Newsletter Signup">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="your@email.com" aria-label="Subscriber Email" required>
+                            <button class="btn btn-luxury p-2" type="submit"><i class="fa-regular fa-paper-plane px-2"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row footer-bottom">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2026 Aura Haven Resort & Spa. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Privacy Policy | Terms of Service</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <div class="back-to-top"><i class="fa-solid fa-chevron-up"></i></div>
+
+    <!-- BOOKING INQUIRY MODAL -->
+    <div class="modal fade modal-luxury" id="bookingInquiryModal" tabindex="-1" aria-labelledby="bookingInquiryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title font-serif" id="bookingInquiryModalLabel">Reservation Inquiry Form</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 bg-light-gray">
+                    <form id="modalBookingForm" class="form-luxury" data-form-type="Booking Inquiry">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="modalCheckIn" class="form-label">Check-In Date *</label>
+                                <input type="date" class="form-control" id="modalCheckIn" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalCheckOut" class="form-label">Check-Out Date *</label>
+                                <input type="date" class="form-control" id="modalCheckOut" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalRoomSelect" class="form-label">Select Room Type *</label>
+                                <select class="form-select" id="modalRoomSelect" required>
+                                    <option value="" disabled selected>Choose room type...</option>
+                                    <option value="Deluxe Haven Room">Deluxe Haven Room ($220/Night)</option>
+                                    <option value="Executive Vista Suite">Executive Vista Suite ($380/Night)</option>
+                                    <option value="Family Comfort Suite">Family Comfort Suite ($290/Night)</option>
+                                    <option value="Presidential Ocean Suite">Presidential Ocean Suite ($650/Night)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalGuestsSelect" class="form-label">Number of Guests *</label>
+                                <select class="form-select" id="modalGuestsSelect" required>
+                                    <option value="" disabled selected>Choose guest count...</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4+">4+ Guests</option>
+                                </select>
+                            </div>
+                            <hr class="my-4 text-muted">
+                            <div class="col-md-6">
+                                <label for="modalName" class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="modalName" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalEmail" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="modalEmail" placeholder="john@example.com" required>
+                            </div>
+                            <div class="col-md-12">
+                                <label for="modalPhone" class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-control" id="modalPhone" placeholder="+1 (555) 123-4567" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="modalRequest" class="form-label">Special Requests (Optional)</label>
+                                <textarea class="form-control" id="modalRequest" rows="3" placeholder="Dietary requests, late arrival, airport transfer details..."></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-luxury w-100 py-3">Send Reservation Inquiry</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Swiper.js JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>

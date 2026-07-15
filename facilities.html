@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Aura Haven Resort & Spa - Facilities & Services. Explore our fine dining restaurant, swimming pool, luxury spa, and business centers.">
+    <title>Facilities & Services | Aura Haven Resort & Spa</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome 6 Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Swiper.js CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <!-- STICKY HEADER & NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-luxury fixed-top navbar-internal" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">AURA<span>HAVEN</span></a>
+            <button class="navbar-toggler navbar-toggler-luxury" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon-custom"></span>
+                <span class="navbar-toggler-icon-custom"></span>
+                <span class="navbar-toggler-icon-custom"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarText">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="rooms.html">Rooms</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="facilities.html">Facilities</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">Gallery</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                <div class="ms-lg-4">
+                    <button class="btn btn-luxury" data-bs-toggle="modal" data-bs-target="#bookingInquiryModal">Book Now</button>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- INTERNAL PAGE HERO BANNER -->
+    <div class="internal-hero" style="background-image: url('assets/lobby.png');">
+        <div class="internal-hero-overlay"></div>
+        <div class="internal-hero-content">
+            <h1 class="internal-hero-title">Resort Facilities</h1>
+            <ul class="breadcrumb-luxury">
+                <li><a href="index.html">Home</a></li>
+                <li class="active">Facilities</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MAIN FACILITIES DETAILS SECTION -->
+    <section class="section-padding bg-light-gray">
+        <div class="container">
+            <div class="text-center">
+                <span class="section-subtitle">World Class services</span>
+                <h2 class="section-title">Amenities & Offerings</h2>
+                <p class="section-desc">At Aura Haven Resort, we offer an immersive hospitality environment where convenience meets true wellness. Discover what awaits you.</p>
+            </div>
+
+            <!-- Facility 1: Dining (Image Left, Text Right) -->
+            <div class="row align-items-center facility-feature-row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="facility-feature-img-wrapper">
+                        <img src="assets/dining.png" class="facility-feature-img" alt="L'Aura Signature Fine Dining Restaurant">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="facility-icon text-start mb-3"><i class="fa-solid fa-utensils"></i></div>
+                    <h3 class="font-serif fs-3 text-primary mb-3">L'Aura Signature Restaurant</h3>
+                    <p class="text-secondary mb-4">Our premium restaurant serves a fusion of local coastal seafood and gourmet international delicacies. Meticulously prepared by our executive chefs, each plate highlights local fresh ingredients sourced daily. Enjoy an extensive list of selected wines under a relaxed, romantic golden glow.</p>
+                    
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-clock text-gold me-2"></i>
+                                <span><strong>Hours:</strong> 6:30 AM - 11:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-circle-info text-gold me-2"></i>
+                                <span>Dress Code: Smart Casual</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-luxury" data-bs-toggle="modal" data-bs-target="#bookingInquiryModal">Inquire Table Reservation</button>
+                </div>
+            </div>
+
+            <!-- Facility 2: Infinity Pool (Image Right, Text Left) -->
+            <div class="row align-items-center facility-feature-row flex-lg-row-reverse">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="facility-feature-img-wrapper">
+                        <img src="assets/hero_exterior.png" class="facility-feature-img" alt="Aura Haven Infinity Swimming Pool">
+                    </div>
+                </div>
+                <div class="col-lg-6 pe-lg-5">
+                    <div class="facility-icon text-start mb-3"><i class="fa-solid fa-water-ladder"></i></div>
+                    <h3 class="font-serif fs-3 text-primary mb-3">Infinity Swimming Pool & Cabanas</h3>
+                    <p class="text-secondary mb-4">Unwind at our magnificent temperature-controlled infinity swimming pool. Overlooking the azure ocean waters, it offers a dramatic viewpoint for sunsets. Guests can lounge on plush sunbeds, book private shaded cabanas, or order signature mocktails and light bites from our poolside lounge bar.</p>
+                    
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-clock text-gold me-2"></i>
+                                <span><strong>Pool Hours:</strong> 7:00 AM - 9:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-circle-info text-gold me-2"></i>
+                                <span>Complimentary Towels & Beds</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-luxury">Contact For Pool Events</a>
+                </div>
+            </div>
+
+            <!-- Facility 3: Rejuvenating Spa (Image Left, Text Right) -->
+            <div class="row align-items-center facility-feature-row">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="facility-feature-img-wrapper">
+                        <img src="assets/spa.png" class="facility-feature-img" alt="Therapeutic Spa & Rejuvenation Room">
+                    </div>
+                </div>
+                <div class="col-lg-6 ps-lg-5">
+                    <div class="facility-icon text-start mb-3"><i class="fa-solid fa-spa"></i></div>
+                    <h3 class="font-serif fs-3 text-primary mb-3">Rejuvenation Wellness Spa</h3>
+                    <p class="text-secondary mb-4">Enter a haven of calm designed to balance mind, body, and soul. Our spa menu includes aromatherapy, deep-tissue massage, seaweed body wraps, and luxury anti-aging facials. Our licensed therapists use natural organic oils to melt your stresses away.</p>
+                    
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-clock text-gold me-2"></i>
+                                <span><strong>Spa Hours:</strong> 9:00 AM - 8:00 PM</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-circle-info text-gold me-2"></i>
+                                <span>Appointments Required</span>
+                            </div>
+                        </div>
+                    </div>
+                    <button class="btn btn-luxury" data-bs-toggle="modal" data-bs-target="#bookingInquiryModal">Book Spa Package</button>
+                </div>
+            </div>
+
+            <!-- Facility 4: Business Lounge (Image Right, Text Left) -->
+            <div class="row align-items-center facility-feature-row flex-lg-row-reverse">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <div class="facility-feature-img-wrapper">
+                        <img src="assets/lobby.png" class="facility-feature-img" alt="Executive Meeting Rooms and Business Lounge">
+                    </div>
+                </div>
+                <div class="col-lg-6 pe-lg-5">
+                    <div class="facility-icon text-start mb-3"><i class="fa-solid fa-briefcase"></i></div>
+                    <h3 class="font-serif fs-3 text-primary mb-3">Executive Business Center</h3>
+                    <p class="text-secondary mb-4">Ideal for corporate guests and remote workers. Our business center features ergonomically designed workspaces, private video-conferencing suites, high-performance copy services, and smart-board conference rooms. Fast fiber internet keeps you operating efficiently at all times.</p>
+                    
+                    <div class="row g-3 mb-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-clock text-gold me-2"></i>
+                                <span><strong>Lounge:</strong> 24/7 Access</span>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <i class="fa-solid fa-circle-info text-gold me-2"></i>
+                                <span>Capacity: Up to 50 guests</span>
+                            </div>
+                        </div>
+                    </div>
+                    <a href="contact.html" class="btn btn-luxury">Inquire Business Rates</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EXTRA MINI SERVICES GRID -->
+    <section class="section-padding bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <span class="section-subtitle">More Perks</span>
+                <h2 class="section-title">Additional Services</h2>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-3 col-sm-6 text-center">
+                    <div class="p-3 border rounded shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div class="fs-1 text-gold mb-3"><i class="fa-solid fa-square-parking"></i></div>
+                        <h5 class="fw-bold mb-2">Valet Parking</h5>
+                        <p class="text-secondary fs-7 mb-0">Secure indoor garage space with 24/7 concierge monitoring.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 text-center">
+                    <div class="p-3 border rounded shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div class="fs-1 text-gold mb-3"><i class="fa-solid fa-dumbbell"></i></div>
+                        <h5 class="fw-bold mb-2">Fitness Gym</h5>
+                        <p class="text-secondary fs-7 mb-0">Equipped with standard treadmills, bikes, free-weights, and trainers.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 text-center">
+                    <div class="p-3 border rounded shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div class="fs-1 text-gold mb-3"><i class="fa-solid fa-shirt"></i></div>
+                        <h5 class="fw-bold mb-2">Dry Cleaning</h5>
+                        <p class="text-secondary fs-7 mb-0">Same-day express laundry services delivered straight to your suite.</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-sm-6 text-center">
+                    <div class="p-3 border rounded shadow-sm h-100 d-flex flex-column justify-content-center align-items-center">
+                        <div class="fs-1 text-gold mb-3"><i class="fa-solid fa-plane-departure"></i></div>
+                        <h5 class="fw-bold mb-2">Airport Shuttles</h5>
+                        <p class="text-secondary fs-7 mb-0">Pre-arranged private vehicles for smooth airport arrivals and transfers.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer-luxury">
+        <div class="container">
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6">
+                    <a class="footer-brand" href="index.html">AURA<span>HAVEN</span></a>
+                    <p class="mt-3 text-secondary pe-lg-4">A sanctuary of pure peace and quiet beauty, dedicated to delivering standard accommodations, luxury business events, and unforgettable resort stays.</p>
+                    <div class="footer-social-icons">
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-facebook-f"></i></a>
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-x-twitter"></i></a>
+                        <a href="#" class="footer-social-icon"><i class="fa-brands fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-2 col-md-6">
+                    <h4>Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="rooms.html">Rooms & Suites</a></li>
+                        <li><a href="facilities.html">Facilities</a></li>
+                        <li><a href="gallery.html">Photo Gallery</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4>Contact Info</h4>
+                    <ul class="footer-links text-secondary">
+                        <li class="mb-3"><i class="fa-solid fa-map-location-dot me-2 text-gold"></i> 128 Ocean Breeze Boulevard, Seaside Haven, SH 45910</li>
+                        <li class="mb-3"><i class="fa-solid fa-phone me-2 text-gold"></i> +1 (800) 459-AURA</li>
+                        <li class="mb-3"><i class="fa-solid fa-envelope me-2 text-gold"></i> reservations@aurahavenresort.com</li>
+                    </ul>
+                </div>
+                <div class="col-lg-3 col-md-6">
+                    <h4>Newsletter</h4>
+                    <p class="text-secondary mb-3">Subscribe to receive details on luxury packages, updates, and seasonal resort rates.</p>
+                    <form class="form-luxury" data-form-type="Newsletter Signup">
+                        <div class="input-group">
+                            <input type="email" class="form-control" placeholder="your@email.com" aria-label="Subscriber Email" required>
+                            <button class="btn btn-luxury p-2" type="submit"><i class="fa-regular fa-paper-plane px-2"></i></button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+            <div class="row footer-bottom">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    <p class="mb-0">&copy; 2026 Aura Haven Resort & Spa. All Rights Reserved.</p>
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    <p class="mb-0">Privacy Policy | Terms of Service</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP BUTTON -->
+    <div class="back-to-top"><i class="fa-solid fa-chevron-up"></i></div>
+
+    <!-- BOOKING INQUIRY MODAL -->
+    <div class="modal fade modal-luxury" id="bookingInquiryModal" tabindex="-1" aria-labelledby="bookingInquiryModalLabel" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h5 class="modal-title font-serif" id="bookingInquiryModalLabel">Reservation Inquiry Form</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body p-4 bg-light-gray">
+                    <form id="modalBookingForm" class="form-luxury" data-form-type="Booking Inquiry">
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label for="modalCheckIn" class="form-label">Check-In Date *</label>
+                                <input type="date" class="form-control" id="modalCheckIn" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalCheckOut" class="form-label">Check-Out Date *</label>
+                                <input type="date" class="form-control" id="modalCheckOut" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalRoomSelect" class="form-label">Select Room Type *</label>
+                                <select class="form-select" id="modalRoomSelect" required>
+                                    <option value="" disabled selected>Choose room type...</option>
+                                    <option value="Deluxe Haven Room">Deluxe Haven Room ($220/Night)</option>
+                                    <option value="Executive Vista Suite">Executive Vista Suite ($380/Night)</option>
+                                    <option value="Family Comfort Suite">Family Comfort Suite ($290/Night)</option>
+                                    <option value="Presidential Ocean Suite">Presidential Ocean Suite ($650/Night)</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalGuestsSelect" class="form-label">Number of Guests *</label>
+                                <select class="form-select" id="modalGuestsSelect" required>
+                                    <option value="" disabled selected>Choose guest count...</option>
+                                    <option value="1">1 Guest</option>
+                                    <option value="2">2 Guests</option>
+                                    <option value="3">3 Guests</option>
+                                    <option value="4+">4+ Guests</option>
+                                </select>
+                            </div>
+                            <hr class="my-4 text-muted">
+                            <div class="col-md-6">
+                                <label for="modalName" class="form-label">Full Name *</label>
+                                <input type="text" class="form-control" id="modalName" placeholder="John Doe" required>
+                            </div>
+                            <div class="col-md-6">
+                                <label for="modalEmail" class="form-label">Email Address *</label>
+                                <input type="email" class="form-control" id="modalEmail" placeholder="john@example.com" required>
+                            </div>
+                            <div class="col-md-12">
+                                <label for="modalPhone" class="form-label">Phone Number *</label>
+                                <input type="tel" class="form-control" id="modalPhone" placeholder="+1 (555) 123-4567" required>
+                            </div>
+                            <div class="col-12">
+                                <label for="modalRequest" class="form-label">Special Requests (Optional)</label>
+                                <textarea class="form-control" id="modalRequest" rows="3" placeholder="Dietary requests, late arrival, airport transfer details..."></textarea>
+                            </div>
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-luxury w-100 py-3">Send Reservation Inquiry</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Swiper.js JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Custom Main JS -->
+    <script src="js/main.js"></script>
+</body>
+</html>
